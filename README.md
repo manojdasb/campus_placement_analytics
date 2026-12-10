@@ -1,3 +1,12 @@
+---
+title: Campus Placement Analytics
+emoji: 🎓
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+---
+
 # Campus Placement Data Analytics System
 
 ## Who builds what

@@ -1,0 +1,216 @@
+sl_no,gender,ssc_p,ssc_b,hsc_p,hsc_b,hsc_s,degree_p,degree_t,workex,etest_p,specialisation,mba_p,status,salary
+1,M,67.0,Others,91.0,Others,Commerce,58.0,Sci&Tech,No,55.0,Mkt&HR,58.8,Placed,270000.0
+2,F,43.79,Others,68.57,Central,Commerce,61.11,Sci&Tech,No,95.68,Mkt&HR,62.89,Not Placed,
+3,F,69.85,Others,65.95,Others,Commerce,50.39,Sci&Tech,No,53.3,Mkt&HR,59.59,Not Placed,
+4,M,67.49,Central,51.01,Others,Commerce,71.25,Comm&Mgmt,No,59.84,Mkt&Fin,68.74,Not Placed,
+5,M,64.3,Others,66.74,Central,Commerce,61.59,Comm&Mgmt,Yes,81.78,Mkt&Fin,66.01,Placed,380000.0
+6,F,67.42,Central,51.23,Central,Science,69.37,Comm&Mgmt,No,78.3,Mkt&HR,45.66,Not Placed,
+7,M,57.53,Central,59.22,Central,Commerce,79.08,Comm&Mgmt,No,63.38,Mkt&HR,62.23,Placed,260000.0
+8,F,50.35,Others,62.76,Central,Commerce,74.21,Comm&Mgmt,No,94.97,Mkt&HR,53.56,Not Placed,
+9,F,65.17,Central,43.17,Central,Science,57.94,Comm&Mgmt,Yes,69.65,Mkt&Fin,68.19,Not Placed,
+10,M,56.31,Others,67.01,Others,Commerce,72.08,Comm&Mgmt,No,78.62,Mkt&Fin,76.44,Placed,250000.0
+11,M,48.92,Others,67.66,Others,Commerce,74.1,Comm&Mgmt,No,54.37,Mkt&Fin,58.99,Not Placed,
+12,M,72.56,Central,64.26,Others,Arts,60.78,Comm&Mgmt,No,92.76,Mkt&Fin,62.43,Placed,410000.0
+13,M,66.32,Others,61.33,Central,Science,59.33,Sci&Tech,No,54.94,Mkt&Fin,60.54,Not Placed,
+14,M,71.47,Others,61.89,Central,Science,65.23,Comm&Mgmt,Yes,68.91,Mkt&Fin,64.03,Placed,260000.0
+15,M,56.12,Central,55.26,Central,Commerce,54.79,Sci&Tech,No,92.51,Mkt&Fin,65.74,Not Placed,
+16,M,59.76,Central,63.03,Central,Commerce,76.3,Comm&Mgmt,No,95.36,Mkt&Fin,69.47,Placed,280000.0
+17,F,56.01,Central,59.92,Others,Commerce,49.16,Comm&Mgmt,No,93.39,Mkt&Fin,56.27,Not Placed,
+18,F,57.25,Central,67.01,Others,Commerce,58.25,Comm&Mgmt,No,89.72,Mkt&Fin,71.12,Placed,350000.0
+19,M,69.15,Central,52.75,Central,Commerce,64.11,Comm&Mgmt,Yes,61.2,Mkt&HR,56.6,Placed,300000.0
+20,F,58.39,Others,68.59,Central,Commerce,64.41,Sci&Tech,Yes,51.53,Mkt&HR,63.61,Placed,520000.0
+21,M,70.92,Others,67.58,Others,Science,67.16,Sci&Tech,Yes,71.69,Mkt&HR,68.72,Placed,300000.0
+22,M,70.74,Central,64.44,Others,Commerce,67.9,Comm&Mgmt,Yes,53.03,Mkt&HR,66.14,Placed,210000.0
+23,M,89.28,Others,61.17,Others,Commerce,64.5,Sci&Tech,Yes,96.11,Mkt&HR,56.56,Placed,390000.0
+24,M,51.68,Central,72.08,Central,Science,73.96,Comm&Mgmt,No,50.39,Mkt&HR,57.93,Not Placed,
+25,M,76.77,Others,47.69,Central,Commerce,51.02,Sci&Tech,Yes,65.62,Mkt&Fin,59.32,Not Placed,
+26,M,66.02,Others,71.06,Central,Commerce,66.0,Comm&Mgmt,No,59.76,Mkt&HR,61.7,Placed,200000.0
+27,M,66.85,Others,68.67,Others,Commerce,61.0,Comm&Mgmt,No,50.66,Mkt&Fin,68.65,Placed,360000.0
+28,F,51.05,Others,69.12,Central,Science,66.93,Comm&Mgmt,Yes,73.96,Mkt&Fin,54.51,Placed,350000.0
+29,M,61.94,Central,70.22,Central,Science,67.55,Comm&Mgmt,Yes,53.65,Mkt&HR,64.71,Placed,340000.0
+30,M,75.18,Others,58.81,Central,Science,59.62,Sci&Tech,No,93.2,Mkt&HR,65.54,Placed,360000.0
+31,M,66.09,Central,63.15,Central,Science,61.51,Comm&Mgmt,No,83.01,Mkt&Fin,65.24,Placed,430000.0
+32,M,67.89,Others,73.01,Others,Commerce,71.55,Sci&Tech,No,67.76,Mkt&HR,64.7,Placed,280000.0
+33,M,63.8,Central,70.74,Central,Commerce,68.44,Comm&Mgmt,Yes,90.4,Mkt&Fin,70.81,Placed,360000.0
+34,M,79.7,Central,68.27,Central,Science,61.24,Sci&Tech,No,88.25,Mkt&HR,64.83,Placed,230000.0
+35,F,66.76,Others,49.34,Others,Arts,80.28,Comm&Mgmt,Yes,65.67,Mkt&Fin,66.97,Placed,260000.0
+36,M,42.8,Others,71.92,Others,Science,82.16,Comm&Mgmt,No,90.67,Mkt&Fin,65.27,Placed,370000.0
+37,M,59.39,Central,78.86,Others,Science,55.76,Comm&Mgmt,No,94.61,Mkt&Fin,72.4,Placed,310000.0
+38,M,45.34,Others,77.11,Others,Commerce,68.11,Comm&Mgmt,Yes,79.75,Mkt&Fin,50.98,Placed,200000.0
+39,F,40.0,Central,68.57,Central,Commerce,83.56,Comm&Mgmt,Yes,66.89,Mkt&HR,69.44,Placed,310000.0
+40,M,61.17,Others,48.87,Central,Science,71.49,Comm&Mgmt,No,93.23,Mkt&Fin,60.49,Not Placed,
+41,M,81.67,Others,76.37,Others,Commerce,67.55,Comm&Mgmt,Yes,95.26,Mkt&Fin,60.37,Placed,230000.0
+42,F,67.52,Others,64.38,Others,Commerce,64.54,Comm&Mgmt,No,66.67,Mkt&HR,56.38,Not Placed,
+43,M,54.1,Central,40.0,Central,Science,62.21,Comm&Mgmt,No,54.14,Mkt&HR,51.16,Not Placed,
+44,F,56.65,Central,70.15,Others,Science,64.51,Comm&Mgmt,No,91.65,Mkt&HR,59.79,Placed,200000.0
+45,M,79.44,Central,49.59,Central,Science,62.14,Sci&Tech,No,81.91,Mkt&Fin,58.01,Not Placed,
+46,F,68.73,Others,51.74,Central,Commerce,71.21,Comm&Mgmt,No,61.14,Mkt&Fin,64.87,Placed,440000.0
+47,M,67.53,Central,59.02,Others,Commerce,63.21,Comm&Mgmt,No,77.21,Mkt&HR,53.46,Not Placed,
+48,M,66.41,Central,80.0,Central,Commerce,62.91,Comm&Mgmt,No,64.79,Mkt&Fin,70.3,Placed,300000.0
+49,M,67.42,Central,61.92,Others,Science,57.58,Comm&Mgmt,Yes,94.12,Mkt&Fin,63.58,Placed,330000.0
+50,F,75.86,Others,68.98,Central,Arts,65.65,Sci&Tech,No,66.42,Mkt&Fin,60.56,Placed,330000.0
+51,M,73.08,Others,85.23,Central,Commerce,59.74,Comm&Mgmt,Yes,59.42,Mkt&Fin,57.89,Placed,210000.0
+52,M,69.37,Central,83.53,Central,Science,64.73,Comm&Mgmt,No,52.07,Mkt&HR,57.43,Placed,260000.0
+53,M,55.53,Central,64.86,Others,Commerce,73.29,Comm&Mgmt,No,66.44,Mkt&HR,55.45,Not Placed,
+54,M,72.62,Central,63.34,Others,Commerce,68.56,Comm&Mgmt,Yes,97.49,Mkt&HR,58.84,Placed,340000.0
+55,M,59.47,Central,52.13,Central,Commerce,69.53,Comm&Mgmt,Yes,60.48,Mkt&Fin,62.04,Not Placed,
+56,M,79.03,Others,58.36,Others,Commerce,68.49,Comm&Mgmt,No,71.99,Mkt&HR,60.97,Placed,210000.0
+57,F,53.02,Others,70.68,Central,Commerce,66.41,Sci&Tech,No,96.66,Mkt&HR,53.8,Not Placed,
+58,M,65.49,Others,70.35,Others,Commerce,65.11,Others,No,50.32,Mkt&Fin,60.46,Placed,370000.0
+59,F,66.92,Central,67.21,Central,Science,63.85,Comm&Mgmt,No,64.16,Mkt&Fin,56.82,Placed,310000.0
+60,M,52.43,Central,76.94,Central,Commerce,71.31,Sci&Tech,No,89.42,Mkt&Fin,62.93,Not Placed,
+61,M,85.94,Central,57.5,Others,Science,58.41,Comm&Mgmt,No,54.6,Mkt&HR,72.81,Placed,310000.0
+62,M,83.06,Others,65.38,Others,Science,75.39,Comm&Mgmt,No,94.56,Mkt&HR,65.63,Placed,290000.0
+63,F,61.9,Others,74.04,Central,Commerce,66.24,Comm&Mgmt,Yes,90.06,Mkt&HR,60.18,Placed,350000.0
+64,M,75.49,Central,72.43,Central,Commerce,60.76,Comm&Mgmt,No,56.87,Mkt&Fin,52.58,Not Placed,
+65,M,71.17,Central,77.78,Others,Science,62.58,Sci&Tech,Yes,78.43,Mkt&HR,53.79,Placed,290000.0
+66,M,40.0,Others,70.37,Central,Commerce,61.26,Sci&Tech,No,76.66,Mkt&Fin,52.22,Not Placed,
+67,M,69.75,Central,62.6,Others,Commerce,67.12,Comm&Mgmt,Yes,83.3,Mkt&HR,66.21,Placed,210000.0
+68,M,66.33,Others,69.98,Others,Commerce,60.98,Comm&Mgmt,Yes,64.73,Mkt&HR,57.56,Placed,300000.0
+69,F,67.92,Others,54.97,Central,Arts,73.99,Sci&Tech,Yes,68.44,Mkt&Fin,62.36,Placed,280000.0
+70,M,55.15,Central,47.97,Central,Science,60.53,Others,Yes,61.56,Mkt&HR,58.39,Not Placed,
+71,F,64.04,Others,72.39,Others,Commerce,50.09,Comm&Mgmt,No,64.01,Mkt&HR,62.53,Not Placed,
+72,M,65.04,Others,65.39,Others,Commerce,60.88,Sci&Tech,Yes,58.43,Mkt&HR,70.13,Placed,200000.0
+73,F,80.07,Others,69.39,Central,Commerce,51.94,Others,Yes,93.41,Mkt&Fin,58.03,Placed,280000.0
+74,F,70.68,Central,47.33,Others,Commerce,65.72,Sci&Tech,No,92.6,Mkt&HR,60.02,Not Placed,
+75,M,66.94,Others,61.98,Others,Arts,73.41,Comm&Mgmt,No,67.28,Mkt&Fin,57.32,Not Placed,
+76,F,83.82,Central,59.4,Central,Science,70.53,Comm&Mgmt,No,83.27,Mkt&Fin,67.07,Placed,370000.0
+77,F,60.89,Others,56.49,Others,Commerce,56.64,Comm&Mgmt,No,73.53,Mkt&Fin,56.05,Not Placed,
+78,F,62.72,Others,41.19,Others,Commerce,60.66,Comm&Mgmt,Yes,63.48,Mkt&Fin,55.43,Not Placed,
+79,M,47.02,Central,62.32,Others,Commerce,78.45,Sci&Tech,No,66.78,Mkt&Fin,53.95,Not Placed,
+80,M,84.26,Others,75.87,Others,Science,68.23,Comm&Mgmt,No,96.33,Mkt&HR,53.83,Placed,320000.0
+81,M,77.61,Central,70.19,Others,Science,66.03,Comm&Mgmt,No,66.39,Mkt&Fin,64.73,Placed,480000.0
+82,F,77.09,Others,59.39,Others,Science,73.39,Comm&Mgmt,Yes,77.78,Mkt&Fin,76.9,Placed,330000.0
+83,M,74.36,Others,65.84,Central,Science,83.17,Sci&Tech,Yes,95.36,Mkt&HR,56.23,Placed,230000.0
+84,M,68.21,Others,74.32,Others,Commerce,75.08,Comm&Mgmt,No,64.28,Mkt&Fin,67.52,Placed,350000.0
+85,F,69.37,Others,40.0,Others,Science,66.98,Sci&Tech,Yes,88.83,Mkt&Fin,63.46,Not Placed,
+86,M,64.23,Others,64.63,Central,Commerce,68.48,Comm&Mgmt,Yes,55.48,Mkt&Fin,55.61,Placed,200000.0
+87,M,64.76,Central,71.98,Central,Science,70.32,Comm&Mgmt,No,85.2,Mkt&Fin,60.4,Placed,540000.0
+88,M,67.6,Others,73.5,Others,Commerce,61.71,Sci&Tech,No,88.72,Mkt&Fin,60.65,Placed,310000.0
+89,M,83.63,Central,84.71,Others,Commerce,58.59,Comm&Mgmt,Yes,90.2,Mkt&HR,57.99,Placed,340000.0
+90,M,73.11,Central,78.49,Others,Arts,66.37,Comm&Mgmt,No,96.8,Mkt&Fin,73.2,Placed,320000.0
+91,M,66.36,Central,69.44,Others,Science,59.37,Comm&Mgmt,Yes,84.13,Mkt&HR,50.94,Not Placed,
+92,F,60.63,Central,69.32,Central,Commerce,65.57,Sci&Tech,No,96.91,Mkt&HR,64.21,Placed,300000.0
+93,M,60.02,Central,74.66,Others,Commerce,66.67,Comm&Mgmt,No,63.36,Mkt&HR,63.92,Placed,380000.0
+94,M,84.63,Central,60.07,Central,Science,82.39,Comm&Mgmt,No,75.03,Mkt&Fin,58.64,Placed,220000.0
+95,M,72.57,Others,65.56,Central,Commerce,60.04,Comm&Mgmt,Yes,60.28,Mkt&Fin,62.87,Not Placed,
+96,F,67.74,Central,75.97,Central,Commerce,65.15,Comm&Mgmt,No,54.01,Mkt&Fin,67.09,Placed,400000.0
+97,M,63.19,Central,87.53,Central,Commerce,64.85,Sci&Tech,No,71.07,Mkt&Fin,62.89,Placed,410000.0
+98,M,54.8,Central,64.25,Central,Science,69.06,Sci&Tech,No,84.54,Mkt&HR,64.42,Placed,320000.0
+99,M,66.26,Others,65.47,Others,Commerce,73.33,Others,No,87.37,Mkt&Fin,66.02,Placed,300000.0
+100,M,76.61,Others,68.18,Central,Commerce,62.57,Sci&Tech,No,50.82,Mkt&HR,50.21,Placed,290000.0
+101,F,62.68,Others,80.78,Others,Commerce,60.25,Comm&Mgmt,No,95.23,Mkt&HR,70.57,Placed,240000.0
+102,F,64.5,Central,65.67,Others,Science,54.52,Comm&Mgmt,No,61.87,Mkt&Fin,75.21,Placed,410000.0
+103,M,64.57,Central,82.16,Central,Commerce,59.52,Sci&Tech,No,64.03,Mkt&Fin,67.69,Placed,330000.0
+104,M,68.21,Central,55.37,Central,Science,69.76,Sci&Tech,No,89.96,Mkt&HR,67.88,Placed,320000.0
+105,F,49.48,Others,63.95,Others,Arts,66.32,Sci&Tech,Yes,92.92,Mkt&HR,53.83,Not Placed,
+106,M,64.41,Central,63.82,Others,Commerce,58.89,Sci&Tech,No,85.35,Mkt&Fin,61.31,Not Placed,
+107,M,57.6,Central,74.65,Central,Commerce,63.39,Sci&Tech,Yes,65.98,Mkt&HR,57.29,Placed,320000.0
+108,F,76.73,Others,77.5,Others,Science,66.22,Comm&Mgmt,Yes,72.22,Mkt&Fin,58.59,Placed,340000.0
+109,M,58.52,Others,49.4,Central,Commerce,69.53,Sci&Tech,Yes,90.06,Mkt&Fin,67.61,Placed,210000.0
+110,M,73.35,Others,55.93,Central,Science,61.85,Comm&Mgmt,No,67.15,Mkt&Fin,57.34,Not Placed,
+111,F,83.77,Central,69.71,Others,Commerce,64.25,Comm&Mgmt,Yes,88.65,Mkt&HR,61.25,Placed,490000.0
+112,F,63.55,Others,58.75,Central,Science,53.27,Comm&Mgmt,No,87.54,Mkt&Fin,50.93,Not Placed,
+113,M,60.38,Others,49.25,Central,Commerce,57.94,Comm&Mgmt,No,72.5,Mkt&Fin,61.08,Not Placed,
+114,F,69.11,Central,77.42,Central,Science,77.32,Comm&Mgmt,No,93.03,Mkt&HR,62.52,Placed,350000.0
+115,M,66.98,Central,71.43,Central,Science,50.68,Comm&Mgmt,Yes,68.46,Mkt&Fin,57.91,Placed,360000.0
+116,F,56.07,Central,71.42,Central,Commerce,63.64,Comm&Mgmt,No,86.0,Mkt&HR,57.82,Not Placed,
+117,F,72.07,Central,60.77,Central,Science,67.53,Sci&Tech,No,80.71,Mkt&HR,72.94,Placed,200000.0
+118,M,89.17,Others,77.32,Central,Science,63.38,Sci&Tech,Yes,65.9,Mkt&HR,54.98,Placed,320000.0
+119,M,64.16,Central,63.36,Central,Commerce,60.34,Sci&Tech,Yes,75.53,Mkt&Fin,55.91,Not Placed,
+120,F,64.77,Central,78.06,Others,Commerce,65.57,Others,Yes,79.09,Mkt&HR,57.31,Placed,230000.0
+121,M,55.51,Others,55.97,Central,Commerce,65.97,Comm&Mgmt,No,75.77,Mkt&Fin,68.95,Placed,320000.0
+122,M,70.51,Others,56.6,Central,Commerce,65.43,Comm&Mgmt,Yes,55.31,Mkt&Fin,74.19,Placed,260000.0
+123,F,53.28,Central,68.25,Central,Science,52.86,Comm&Mgmt,No,97.59,Mkt&Fin,63.93,Not Placed,
+124,M,54.82,Central,58.27,Others,Commerce,64.97,Comm&Mgmt,Yes,96.4,Mkt&Fin,57.84,Not Placed,
+125,F,81.08,Central,73.43,Others,Science,60.01,Others,No,51.8,Mkt&Fin,59.52,Placed,340000.0
+126,M,57.04,Others,68.86,Central,Arts,62.17,Comm&Mgmt,No,95.33,Mkt&HR,68.18,Placed,340000.0
+127,M,78.89,Central,55.85,Others,Arts,67.59,Sci&Tech,No,75.51,Mkt&HR,56.72,Not Placed,
+128,M,83.77,Central,66.8,Central,Science,70.49,Sci&Tech,Yes,56.03,Mkt&Fin,70.43,Placed,240000.0
+129,M,69.85,Others,62.14,Others,Science,72.28,Comm&Mgmt,No,89.39,Mkt&Fin,70.22,Placed,220000.0
+130,M,73.09,Central,76.07,Central,Commerce,62.53,Sci&Tech,No,70.78,Mkt&Fin,62.41,Placed,250000.0
+131,F,88.47,Central,59.04,Others,Arts,72.47,Comm&Mgmt,No,84.23,Mkt&Fin,65.75,Placed,210000.0
+132,M,64.84,Central,61.17,Others,Commerce,74.22,Comm&Mgmt,Yes,89.71,Mkt&HR,66.35,Placed,240000.0
+133,M,60.48,Others,79.32,Central,Science,73.96,Comm&Mgmt,No,75.83,Mkt&HR,71.01,Placed,270000.0
+134,M,52.11,Central,90.62,Others,Science,75.73,Comm&Mgmt,No,52.38,Mkt&Fin,55.9,Placed,220000.0
+135,F,67.46,Central,87.99,Central,Science,64.98,Comm&Mgmt,Yes,89.48,Mkt&HR,68.85,Placed,200000.0
+136,M,83.27,Others,66.7,Others,Commerce,64.78,Comm&Mgmt,No,83.31,Mkt&HR,59.82,Placed,200000.0
+137,F,77.56,Central,68.41,Central,Commerce,71.78,Others,No,93.69,Mkt&Fin,57.55,Placed,320000.0
+138,M,56.64,Others,82.87,Central,Commerce,56.43,Comm&Mgmt,No,62.97,Mkt&HR,62.6,Not Placed,
+139,M,57.59,Central,64.63,Central,Commerce,67.47,Comm&Mgmt,Yes,87.69,Mkt&HR,60.76,Not Placed,
+140,F,61.45,Central,55.26,Others,Commerce,62.29,Sci&Tech,Yes,91.91,Mkt&HR,56.27,Not Placed,
+141,F,70.21,Others,67.29,Others,Commerce,63.42,Comm&Mgmt,No,67.04,Mkt&Fin,52.74,Not Placed,
+142,M,64.74,Others,70.97,Others,Science,53.81,Others,No,69.69,Mkt&HR,56.54,Placed,330000.0
+143,M,69.36,Others,56.88,Central,Science,59.77,Sci&Tech,No,66.03,Mkt&HR,70.42,Placed,200000.0
+144,F,70.26,Central,47.89,Central,Commerce,65.86,Comm&Mgmt,Yes,50.27,Mkt&Fin,73.38,Placed,500000.0
+145,M,63.71,Others,50.2,Central,Commerce,72.22,Comm&Mgmt,No,61.11,Mkt&Fin,65.77,Not Placed,
+146,F,66.56,Central,73.32,Central,Commerce,72.93,Comm&Mgmt,Yes,65.91,Mkt&Fin,68.88,Placed,270000.0
+147,M,69.27,Others,57.66,Others,Commerce,65.44,Comm&Mgmt,Yes,55.2,Mkt&HR,59.0,Placed,210000.0
+148,M,66.08,Others,64.45,Others,Commerce,64.67,Comm&Mgmt,No,86.75,Mkt&HR,61.55,Placed,310000.0
+149,M,72.54,Central,68.34,Central,Science,60.19,Comm&Mgmt,Yes,70.49,Mkt&Fin,63.64,Placed,200000.0
+150,F,87.58,Central,72.81,Central,Commerce,68.82,Comm&Mgmt,No,77.27,Mkt&HR,55.73,Placed,230000.0
+151,M,73.51,Others,62.32,Central,Commerce,64.27,Sci&Tech,No,63.66,Mkt&HR,56.26,Placed,340000.0
+152,F,67.61,Central,71.49,Others,Commerce,70.24,Comm&Mgmt,Yes,67.3,Mkt&Fin,62.56,Placed,290000.0
+153,F,48.45,Others,56.21,Others,Science,78.26,Others,No,86.16,Mkt&Fin,60.14,Placed,250000.0
+154,F,71.27,Others,62.02,Central,Commerce,65.77,Sci&Tech,No,72.55,Mkt&HR,55.83,Placed,360000.0
+155,M,45.59,Others,54.73,Others,Commerce,55.52,Comm&Mgmt,Yes,78.63,Mkt&Fin,64.24,Not Placed,
+156,F,51.5,Others,78.45,Central,Commerce,59.97,Comm&Mgmt,No,70.29,Mkt&Fin,60.47,Placed,300000.0
+157,M,76.4,Others,65.7,Central,Science,55.79,Comm&Mgmt,No,76.74,Mkt&HR,67.92,Placed,250000.0
+158,M,74.77,Central,57.87,Central,Commerce,57.62,Comm&Mgmt,Yes,93.07,Mkt&HR,61.97,Placed,230000.0
+159,M,65.35,Central,62.12,Others,Science,75.14,Others,No,62.84,Mkt&Fin,60.26,Placed,320000.0
+160,M,48.19,Others,63.56,Others,Commerce,67.59,Comm&Mgmt,No,74.91,Mkt&Fin,62.74,Not Placed,
+161,M,62.92,Others,73.71,Central,Science,55.36,Comm&Mgmt,No,82.99,Mkt&Fin,61.0,Placed,450000.0
+162,F,59.53,Others,48.45,Others,Commerce,70.58,Comm&Mgmt,No,54.17,Mkt&HR,58.13,Not Placed,
+163,F,74.01,Central,54.59,Central,Commerce,74.82,Comm&Mgmt,Yes,96.18,Mkt&HR,59.67,Placed,460000.0
+164,M,91.84,Central,61.84,Others,Science,63.48,Comm&Mgmt,Yes,73.94,Mkt&HR,66.35,Placed,210000.0
+165,M,69.39,Central,93.86,Others,Science,61.27,Comm&Mgmt,No,61.78,Mkt&HR,65.75,Placed,330000.0
+166,M,58.43,Central,76.51,Others,Commerce,63.64,Sci&Tech,No,86.5,Mkt&HR,69.46,Placed,210000.0
+167,M,54.12,Central,64.77,Central,Commerce,67.99,Comm&Mgmt,No,89.15,Mkt&Fin,52.18,Not Placed,
+168,F,66.38,Others,73.83,Others,Arts,70.48,Sci&Tech,No,80.27,Mkt&HR,59.72,Not Placed,
+169,M,65.06,Others,88.63,Central,Commerce,74.28,Comm&Mgmt,No,93.98,Mkt&Fin,59.6,Placed,330000.0
+170,F,54.33,Central,63.43,Others,Commerce,74.49,Comm&Mgmt,Yes,54.27,Mkt&Fin,63.0,Placed,210000.0
+171,M,68.28,Central,61.97,Others,Arts,74.3,Comm&Mgmt,Yes,75.32,Mkt&Fin,59.38,Placed,380000.0
+172,M,54.34,Others,79.33,Others,Commerce,75.53,Sci&Tech,Yes,85.66,Mkt&HR,59.02,Placed,230000.0
+173,M,79.23,Central,71.44,Others,Commerce,70.63,Others,No,94.01,Mkt&Fin,66.54,Placed,290000.0
+174,M,78.69,Central,73.38,Others,Commerce,55.28,Sci&Tech,Yes,80.79,Mkt&Fin,63.03,Placed,310000.0
+175,M,78.93,Central,60.41,Central,Commerce,65.08,Comm&Mgmt,Yes,78.91,Mkt&Fin,55.24,Placed,330000.0
+176,M,61.79,Others,87.17,Central,Commerce,68.2,Comm&Mgmt,No,68.63,Mkt&Fin,69.74,Placed,200000.0
+177,F,72.66,Others,84.81,Others,Science,63.32,Comm&Mgmt,No,77.44,Mkt&HR,67.78,Placed,420000.0
+178,F,65.55,Central,72.23,Central,Commerce,72.38,Comm&Mgmt,Yes,76.63,Mkt&HR,58.67,Placed,320000.0
+179,F,62.72,Central,73.53,Central,Commerce,63.48,Comm&Mgmt,No,93.44,Mkt&HR,66.82,Placed,250000.0
+180,M,63.27,Central,43.7,Others,Science,59.52,Comm&Mgmt,Yes,89.7,Mkt&Fin,57.74,Not Placed,
+181,F,52.7,Central,73.01,Others,Science,76.11,Others,No,85.39,Mkt&Fin,68.53,Placed,200000.0
+182,F,51.12,Others,63.86,Central,Science,70.66,Sci&Tech,Yes,94.34,Mkt&Fin,60.74,Not Placed,
+183,F,75.74,Others,70.77,Central,Commerce,67.53,Sci&Tech,No,53.18,Mkt&HR,57.34,Placed,320000.0
+184,M,64.9,Others,73.51,Others,Science,72.49,Sci&Tech,Yes,86.94,Mkt&Fin,59.84,Placed,260000.0
+185,F,69.38,Central,62.25,Central,Science,73.44,Comm&Mgmt,No,72.25,Mkt&HR,57.56,Placed,210000.0
+186,M,78.02,Central,47.4,Others,Commerce,68.39,Comm&Mgmt,No,86.09,Mkt&Fin,63.11,Placed,250000.0
+187,M,47.94,Central,70.05,Central,Science,48.8,Comm&Mgmt,Yes,64.22,Mkt&Fin,63.02,Not Placed,
+188,M,58.37,Others,57.84,Central,Commerce,61.27,Comm&Mgmt,Yes,72.43,Mkt&HR,62.21,Not Placed,
+189,M,68.93,Central,62.37,Others,Commerce,62.8,Comm&Mgmt,No,89.58,Mkt&Fin,58.77,Placed,240000.0
+190,M,71.31,Central,59.35,Others,Commerce,59.11,Sci&Tech,No,51.69,Mkt&Fin,40.77,Not Placed,
+191,M,62.85,Others,62.24,Central,Science,67.39,Comm&Mgmt,No,63.97,Mkt&Fin,62.54,Not Placed,
+192,M,78.32,Central,40.6,Central,Science,74.35,Comm&Mgmt,No,73.45,Mkt&HR,51.0,Placed,290000.0
+193,M,69.31,Central,79.39,Others,Science,62.61,Comm&Mgmt,No,90.87,Mkt&Fin,63.42,Placed,240000.0
+194,M,53.65,Central,68.79,Central,Commerce,58.06,Sci&Tech,No,62.96,Mkt&HR,68.56,Not Placed,
+195,M,56.76,Central,78.23,Others,Arts,80.2,Comm&Mgmt,No,89.51,Mkt&Fin,63.59,Placed,210000.0
+196,F,75.86,Central,87.78,Central,Science,62.84,Sci&Tech,No,61.74,Mkt&HR,59.74,Placed,250000.0
+197,M,72.1,Others,66.25,Others,Commerce,57.37,Comm&Mgmt,No,64.55,Mkt&Fin,60.96,Not Placed,
+198,M,46.11,Central,46.17,Others,Commerce,67.66,Comm&Mgmt,Yes,76.58,Mkt&Fin,61.23,Not Placed,
+199,F,81.82,Others,56.17,Central,Science,68.98,Comm&Mgmt,Yes,81.39,Mkt&HR,58.81,Placed,320000.0
+200,M,73.58,Others,52.72,Others,Commerce,61.06,Comm&Mgmt,Yes,92.24,Mkt&HR,58.61,Placed,300000.0
+201,F,81.78,Central,60.48,Others,Science,71.53,Sci&Tech,Yes,92.21,Mkt&HR,56.64,Placed,300000.0
+202,F,62.78,Others,66.88,Others,Science,62.59,Others,No,62.01,Mkt&Fin,68.89,Placed,220000.0
+203,M,63.75,Others,43.98,Others,Commerce,59.54,Sci&Tech,Yes,85.79,Mkt&HR,61.91,Not Placed,
+204,M,54.61,Central,69.77,Central,Science,67.25,Comm&Mgmt,Yes,80.48,Mkt&Fin,67.55,Placed,250000.0
+205,M,94.91,Central,49.39,Others,Commerce,71.4,Comm&Mgmt,No,68.53,Mkt&HR,60.55,Placed,220000.0
+206,M,65.07,Central,69.27,Central,Commerce,61.56,Sci&Tech,Yes,87.25,Mkt&HR,62.42,Placed,240000.0
+207,F,84.46,Central,64.8,Central,Commerce,68.31,Sci&Tech,Yes,93.08,Mkt&HR,61.01,Placed,260000.0
+208,F,59.88,Central,62.55,Others,Science,65.35,Comm&Mgmt,No,73.0,Mkt&HR,64.68,Placed,210000.0
+209,F,68.8,Others,65.2,Central,Commerce,85.77,Comm&Mgmt,No,93.97,Mkt&Fin,66.79,Placed,210000.0
+210,M,48.62,Others,60.06,Others,Science,61.04,Comm&Mgmt,No,56.13,Mkt&HR,63.39,Not Placed,
+211,M,62.79,Central,59.26,Central,Commerce,75.69,Comm&Mgmt,No,57.98,Mkt&Fin,58.09,Not Placed,
+212,M,77.82,Central,47.49,Central,Science,65.63,Sci&Tech,No,86.68,Mkt&HR,57.48,Not Placed,
+213,M,53.23,Others,65.67,Central,Science,65.11,Comm&Mgmt,No,64.67,Mkt&HR,71.62,Not Placed,
+214,M,78.79,Others,86.3,Others,Commerce,71.05,Comm&Mgmt,No,78.1,Mkt&Fin,60.38,Placed,270000.0
+215,F,70.71,Central,87.79,Others,Arts,72.26,Comm&Mgmt,No,73.86,Mkt&Fin,60.31,Placed,220000.0
