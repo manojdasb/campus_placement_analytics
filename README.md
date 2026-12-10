@@ -113,6 +113,22 @@ campus_placement_analytics/
 
 Uploaded records are stored in a local SQLite database at `data/placement.db`. On hosted services that use temporary local storage, uploaded data may not survive an app restart or redeployment. Use sample or non-sensitive data for demos; do not upload private student records to a public demo. Persistent, production use requires an appropriately secured database and hosting setup.
 
+---
+
+## 🌐 Connect with the creator
+
+Have feedback, ideas, or a collaboration in mind? I’d love to hear from you.
+
+<p align="center">
+  <a href="https://manojdasb.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit%20my%20site-5B5FEF?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/manojdas18/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:manojdasb12@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+<p align="center">
+  <sub>Made with 🎓, data, and a little Python magic.</sub>
+</p>
+
 ## Built with
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
