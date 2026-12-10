@@ -1,90 +1,121 @@
----
-title: Campus Placement Analytics
-emoji: 🎓
-colorFrom: blue
-colorTo: indigo
-sdk: docker
-app_port: 7860
----
+# 🎓 Campus Placement Analytics
 
-# Campus Placement Data Analytics System
+<p align="center">
+  <strong>Turn placement spreadsheets into clear, interactive insights.</strong><br>
+  Upload student outcome data, explore cohort trends, and look up individual student profiles.
+</p>
 
-## Who builds what
+<p align="center">
+  <a href="https://campusplacementanalytics-dcw7z2iq3nnrpqugdqjc8d.streamlit.app/"><strong>🚀 Open the live app</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/manojdasb/campus_placement_analytics"><strong>Browse the source</strong></a>
+</p>
 
-| Part | Owner | Folder / files |
-| --- | --- | --- |
-| **Input** (upload, validate, read CSV/XLSX/PDF, column matching, cleaning, store in DB) FR1-FR6 | Manoj | `input_module/`, `pages/1_Upload_Data.py`, `core/` |
-| **Analytics dashboard** (KPIs, charts, factor comparisons, filters, and CSV export) FR7-FR15 | `analytics/`, `pages/2_Dashboard.py` |
-| **Student search + individual profile** FR16-FR18 | `analytics/data.py`, `pages/3_Student_Search.py` |
-
-Run: `pip install -r requirements.txt` then `streamlit run app.py`.
-Test: `python -m pytest tests -q`. Sample file: `python sample_data/make_sample_data.py`.
+<p align="center">
+  <img alt="Python 3.11" src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Built%20with-Streamlit-FF4B4B?logo=streamlit&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white">
+  <a href="https://campusplacementanalytics-dcw7z2iq3nnrpqugdqjc8d.streamlit.app/"><img alt="Live demo" src="https://img.shields.io/badge/Demo-Live-brightgreen?logo=streamlit&logoColor=white"></a>
+</p>
 
 ---
 
-## Handoff contract (for the dashboard / search agent)
+## See it in action
 
-**1. Get the data from SQLite, never from the uploaded file.**
+**[Launch Campus Placement Analytics →](https://campusplacementanalytics-dcw7z2iq3nnrpqugdqjc8d.streamlit.app/)**
 
-```python
-from core.db import connection, list_uploads, get_latest_upload_id
+Upload a placement dataset to explore it. The repository includes sample CSV, Excel, and PDF files under [`sample_data/`](sample_data/) for trying the workflow.
 
-upload_id = st.session_state.get("active_upload_id") or get_latest_upload_id()
-if upload_id is None:
-    st.info("Please upload data first."); st.stop()
+## What you can do
 
-with connection() as conn:
-    rows = conn.execute("SELECT ... WHERE s.upload_id = :u", {"u": upload_id}).fetchall()
+### 📥 Bring your placement data
+- Upload **CSV**, **Excel (`.xlsx`)**, or **text-based PDF** files up to 10 MB.
+- Preview the data and review automatically suggested column matches before saving.
+- Validate and clean records, with a summary of changes and any rows that were excluded.
+
+### 📊 Explore cohort outcomes
+- See student counts, placements, placement rate, and average salary for placed students.
+- Filter by degree field, specialisation, and work experience.
+- Compare outcomes across degree fields and academic measures.
+- Review salary comparisons and export dashboard data as CSV.
+- Missing columns are handled gracefully; unavailable comparisons are omitted.
+
+### 🔎 Find a student
+- Search by name, student ID, or roll number.
+- View placement status, recorded salary, profile details, and academic scores.
+- Compare a student's available scores with the selected cohort median.
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[CSV / XLSX / text PDF] --> B[Preview and map columns]
+    B --> C[Validate and clean]
+    C --> D[(SQLite database)]
+    D --> E[Interactive dashboard]
+    D --> F[Student search and profiles]
 ```
 
-`st.session_state["active_upload_id"]` is set by the Upload page (and by its "Dataset used by the dashboard" picker).
-**Every query must filter by `upload_id`** - several uploads can live in the same database.
+1. Select a placement file and check the detected columns.
+2. Confirm or adjust the column mapping.
+3. Clean and save the records.
+4. Explore the selected dataset in the dashboard or search for a student.
 
-**2. Tables** (SRS 4.3, created automatically by `core/db.py`). Cleaned data is already in them:
+Each upload is kept as a separate dataset so you can switch between uploads without mixing their records.
 
-| Table | Notes |
-| --- | --- |
-| `upload` | one row per file |
-| `student` | one row per student: `student_id` (global PK), `upload_id`, **`source_id`**, `roll_no`, `student_name`, `gender`, `ssc_p`, `hsc_p`, `degree_p`, `degree_t`, `mba_p`, `specialisation`, `workex`, `etest_p`, + `cgpa`, `internships`, `skills` |
-| `placement` | `student_id` (PK/FK), `status` = `'Placed'` or `'Not Placed'` exactly, `salary` (NULL unless placed) |
-| `model_run`, `prediction` | created empty - **yours to fill** (FR12-FR14) |
+## Run it locally
 
-**3. Two deliberate differences from the SRS - please read.**
+Requires **Python 3.11 or newer**.
 
-- **`student.source_id` (new).** The SRS makes `sl_no` the "student ID", but `student_id` has to be unique across *all* uploads, so a second file with `sl_no = 1` would collide. So `student_id` is an internal auto number and the file's own ID is stored in `source_id` (text). **For FR16 search "by student ID", match `source_id`, not `student_id`.**
-  In the SRS 6.6 query use `CAST(s.source_id AS TEXT) = :term` instead of `CAST(s.student_id AS TEXT) = :term`. TC10 (ID 1 -> Placed, 270000) then works; this is tested.
-  Display `source_id` to the user as "Student ID".
-- **`cgpa`, `internships`, `skills` (new nullable columns).** SRS 4.2 says to use direct columns if the file has them. They are NULL when absent.
+```powershell
+git clone https://github.com/manojdasb/campus_placement_analytics.git
+cd campus_placement_analytics
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
 
-**4. Columns can be missing.** If the file lacked a column, its DB column is all NULL. Per SRS 5.1, skip that KPI/chart and tell the user.
-Test with `SELECT COUNT(etest_p) ...` (COUNT ignores NULLs) and don't draw charts for a column that has 0.
-`workex` and `gender` use fixed labels: `'Yes'/'No'` and `'M'/'F'`.
+Streamlit prints a local URL (usually `http://localhost:8501`) when the app is ready.
 
-**5. Data is already clean** (SRS 4.4): no duplicates, percentages in 0-100, inputs filled (median / most frequent), salary only for placed students. Don't re-clean; just query.
+## Try the included sample data
 
-**6. Other rules from the SRS to keep in mind:** no model if < 50 rows or one status value (`core.config.MIN_RECORDS_FOR_MODEL`); exclude `salary` and `gender` from model inputs; keep model/analysis code in its own module (NFR7).
+Choose any sample file in [`sample_data/`](sample_data/) from the app's upload page:
 
-**7. Pages.** Streamlit orders the sidebar by filename. Upload is `1_`. Use `2_Dashboard.py`, `3_Student_Search.py`, `4_Prediction.py`.
+- `sample_placement.csv`
+- `sample_placement.xlsx`
+- `sample_placement.pdf`
 
----
+The PDF reader supports text-based PDFs; scanned/image-only PDFs are not supported.
 
-## What the input module does (`input_module/`)
+## Run the tests
 
-| File | Step | SRS |
-| --- | --- | --- |
-| `validator.py` | type (CSV/XLSX/PDF), size <= 10 MB, status column present | FR2 |
-| `reader.py` | read CSV (auto encoding/delimiter), XLSX (first sheet with data), text-PDF tables; scanned PDFs give a clear error | FR1 |
-| `column_mapper.py` | match columns to fields by name -> similar name -> values (status only); classify column types | FR3 |
-| `cleaner.py` | 4.4 cleaning rules + summary of every change + notes (e.g. "model won't train") | FR5 |
-| `loader.py` | save `upload`, `student`, `placement` in one transaction (all rows or none) | FR6 |
-| `pipeline.py` | `prepare_upload()` -> user corrects mapping (FR4, in the UI) -> `process_upload()` | - |
+```powershell
+python -m pytest tests -q
+```
 
-Cleaning decisions the SRS left open:
-- A row with a percentage outside 0-100 (CGPA: 0-10) is **removed** and counted in the summary.
-- A row whose placement status is missing or unreadable is **removed** (cannot guess the target). `yes/placed/selected` and `no/not placed/unplaced` spellings are accepted.
-- Salary given for a Not Placed student is **cleared**; a Placed student with no salary stays blank (never guessed).
+## Project structure
 
-## SRS test cases covered by `tests/`
-TC1, TC2, TC3, TC4 directly. The SRS 6.3 SQL queries and TC10/TC11-style lookups are also run against stored data.
+```text
+campus_placement_analytics/
+├── app.py                  # Streamlit home page
+├── pages/                  # Upload, dashboard, and student search pages
+├── input_module/           # Reading, validation, mapping, cleaning, and loading
+├── analytics/              # Queries and analytics data helpers
+├── core/                   # Shared configuration and SQLite schema
+├── sample_data/            # Example CSV, Excel, and PDF datasets
+├── tests/                  # Automated tests
+├── requirements.txt        # Python dependencies
+└── Dockerfile              # Optional Docker deployment configuration
+```
 
-# campus_placement_analytics
+## Data and deployment note
+
+Uploaded records are stored in a local SQLite database at `data/placement.db`. On hosted services that use temporary local storage, uploaded data may not survive an app restart or redeployment. Use sample or non-sensitive data for demos; do not upload private student records to a public demo. Persistent, production use requires an appropriately secured database and hosting setup.
+
+## Built with
+
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![SQLite](https://img.shields.io/badge/SQLite-Storage-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20processing-150458?logo=pandas&logoColor=white)](https://pandas.pydata.org/)
